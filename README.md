@@ -1,4 +1,4 @@
-<![CDATA[# 🚀 CAT Station — Frontend Track
+# 🚀 CAT Station — Frontend Track
 
 > **Build Real. Ship Real. Think Like a Developer.**
 
@@ -106,4 +106,4 @@ This bootcamp is:
 This curriculum is created for the **CAT Student Activity** — Frontend Track 2025-2026.
 
 Built with ❤️ by the CAT Frontend Team.
-]]>
+
